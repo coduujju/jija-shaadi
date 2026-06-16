@@ -2,7 +2,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import { GoldDust } from "./GoldDust";
 import { CrossedSwords, LotusMark } from "./Motifs";
-import { COUPLE } from "../../data/wedding";
+import { COUPLE, LOGO_GOLD } from "../../data/wedding";
 
 const ease = [0.16, 1, 0.3, 1];
 
@@ -53,19 +53,15 @@ export const Hero = () => {
           The Wedding Of
         </motion.p>
 
-        <motion.h1
+        <motion.img
+          src={LOGO_GOLD}
+          alt="Ojaswini & Trayambak"
           custom={2}
           variants={fade}
           initial="hidden"
           animate="show"
-          className="font-serif-display mt-6 text-5xl font-light leading-[0.95] tracking-tight text-[#fdfbf7] sm:text-6xl md:text-7xl lg:text-[5.5rem]"
-        >
-          <span className="gold-shimmer">{COUPLE.groom}</span>
-          <span className="mx-3 inline-block align-middle text-3xl font-light text-[#eba0b4]/80 md:text-5xl">
-            &amp;
-          </span>
-          <span className="gold-shimmer">{COUPLE.bride}</span>
-        </motion.h1>
+          className="mt-6 w-[300px] max-w-[80vw] object-contain drop-shadow-[0_0_30px_rgba(212,175,55,0.18)] sm:w-[380px] md:w-[460px]"
+        />
 
         <motion.div
           custom={3}

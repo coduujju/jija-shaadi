@@ -4,6 +4,9 @@
 export const LOGO_IMAGE =
   "https://customer-assets.emergentagent.com/job_captain-love-story/artifacts/uk27zbsk_image.png";
 
+// Processed transparent + gold version (white background removed) for the dark theme.
+export const LOGO_GOLD = "/brand-logo.png?v=2";
+
 export const COUPLE = {
   groom: "Trayambak",
   bride: "Ojaswini",
