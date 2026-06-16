@@ -1,5 +1,9 @@
 // Central wedding content — edit here to update the site.
 
+// The couple's monogram logo (gold sunburst "O & T" on white).
+export const LOGO_IMAGE =
+  "https://customer-assets.emergentagent.com/job_captain-love-story/artifacts/uk27zbsk_image.png";
+
 export const COUPLE = {
   groom: "Trayambak",
   bride: "Ojaswini",
