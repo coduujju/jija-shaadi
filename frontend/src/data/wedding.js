@@ -1,0 +1,97 @@
+// Central wedding content — edit here to update the site.
+
+export const COUPLE = {
+  groom: "Trayambak",
+  bride: "Ojaswini",
+  groomRank: "Capt.",
+  brideRank: "Capt.",
+  // Countdown target — the Shaadi (wedding) day
+  weddingDate: "2026-07-11T18:00:00+05:30",
+  venue: "Bhanwar Singh Palace",
+  city: "Jaipur, Rajasthan",
+  tagline: "Two soldiers, one forever.",
+};
+
+export const STORY_QUOTE = {
+  text:
+    "Like Radha offered the lotus and Krishna reached for her hand, two hearts in uniform found their truest posting — beside one another, for life.",
+};
+
+export const EVENTS = [
+  {
+    id: "haldi",
+    name: "Haldi",
+    subtitle: "The Golden Glow",
+    date: "10 July 2026",
+    day: "Friday",
+    time: "9:00 PM onwards",
+    note: "An evening drenched in turmeric, marigold & laughter.",
+  },
+  {
+    id: "sangeet",
+    name: "Sangeet",
+    subtitle: "A Night of Song",
+    date: "10 July 2026",
+    day: "Friday",
+    time: "Following the Haldi",
+    note: "Music, dance and stories under the Jaipur sky.",
+  },
+  {
+    id: "shaadi",
+    name: "Shaadi",
+    subtitle: "The Sacred Vows",
+    date: "11 July 2026",
+    day: "Saturday",
+    time: "Evening · Phere at Muhurat",
+    note: "Seven steps, one lifetime — sealed by fire and stars.",
+  },
+];
+
+// Hero / essence art — the Radha–Krishna lotus painting shared by the couple.
+export const ESSENCE_IMAGE =
+  "https://customer-assets.emergentagent.com/job_6145ff5d-d2cd-4374-8dd5-b65b7a24a689/artifacts/gopj6tk6_image.png";
+
+// The couple's own photographs.
+export const GALLERY = [
+  {
+    url:
+      "https://customer-assets.emergentagent.com/job_captain-love-story/artifacts/d7uuifry_image.png",
+    alt: "Trayambak & Ojaswini holding hands, in pink and ivory",
+    span: "lg:col-span-2 lg:row-span-2",
+  },
+  {
+    url:
+      "https://customer-assets.emergentagent.com/job_captain-love-story/artifacts/kxobq97f_image.png",
+    alt: "A golden-hour moment beneath the trees",
+    span: "",
+  },
+  {
+    url:
+      "https://customer-assets.emergentagent.com/job_captain-love-story/artifacts/tehanxn4_image.png",
+    alt: "Smiling together in the mountains",
+    span: "",
+  },
+  {
+    url:
+      "https://customer-assets.emergentagent.com/job_captain-love-story/artifacts/o35q2umi_image.png",
+    alt: "A quiet afternoon by the sea",
+    span: "lg:col-span-2",
+  },
+  {
+    url:
+      "https://customer-assets.emergentagent.com/job_captain-love-story/artifacts/02rndt6x_image.png",
+    alt: "Chasing the monsoon together",
+    span: "",
+  },
+];
+
+// The couple's engagement portrait, used as the love-story image.
+export const COUPLE_IMAGE =
+  "https://customer-assets.emergentagent.com/job_captain-love-story/artifacts/d7uuifry_image.png";
+
+export const VENUE_IMAGE =
+  "https://images.unsplash.com/photo-1721572321878-46fbef2e4bbd?crop=entropy&cs=srgb&fm=jpg&q=85&w=1400";
+
+// Exact Google Maps directions link provided by the couple.
+export const MAPS_URL =
+  "https://www.google.com/maps?rlz=1C5CHFA_enIN1121IN1121&um=1&ie=UTF-8&fb=1&gl=in&sa=X&geocode=KcG_yhNbSWw5MaSdi0I7m394&daddr=opposite+Solitaire+Industrial+Park,+Bagru,+Dahmi+Kalan,+Rajasthan+303007";
