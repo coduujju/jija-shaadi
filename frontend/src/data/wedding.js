@@ -96,6 +96,10 @@ export const GALLERY = [
 export const COUPLE_IMAGE =
   "https://customer-assets.emergentagent.com/job_captain-love-story/artifacts/d7uuifry_image.png";
 
+// Ritual photo (marigold in open palms) for the closing section.
+export const RITUAL_IMAGE =
+  "https://customer-assets.emergentagent.com/job_captain-love-story/artifacts/y55v5w3q_image.png";
+
 export const VENUE_IMAGE =
   "https://images.unsplash.com/photo-1721572321878-46fbef2e4bbd?crop=entropy&cs=srgb&fm=jpg&q=85&w=1400";
 

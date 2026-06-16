@@ -1,7 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { CrossedSwords, LotusMark } from "./Motifs";
-import { COUPLE } from "../../data/wedding";
+import { COUPLE, RITUAL_IMAGE } from "../../data/wedding";
 
 const ease = [0.16, 1, 0.3, 1];
 
@@ -9,16 +9,37 @@ export const Footer = () => {
   return (
     <footer
       data-testid="footer-section"
-      className="relative w-full overflow-hidden px-6 pb-16 pt-24 text-center md:pt-32"
+      className="relative w-full overflow-hidden px-6 pb-16 pt-0 text-center"
     >
-      <div className="pointer-events-none absolute inset-x-0 top-0 mx-auto h-px max-w-3xl bg-gradient-to-r from-transparent via-[#d4af37]/40 to-transparent" />
+      {/* Ritual photo banner, fading into the night-blue */}
+      <motion.div
+        initial={{ opacity: 0, scale: 1.06 }}
+        whileInView={{ opacity: 1, scale: 1 }}
+        viewport={{ once: true, margin: "-60px" }}
+        transition={{ duration: 1.6, ease }}
+        className="relative mx-auto h-[44vh] max-h-[460px] w-full overflow-hidden md:h-[56vh]"
+        data-testid="ritual-photo"
+      >
+        <img
+          src={RITUAL_IMAGE}
+          alt="Marigold blessings cupped in open palms"
+          loading="lazy"
+          className="h-full w-full object-cover object-center"
+        />
+        {/* fades: top into navy, bottom into navy, subtle blue tint */}
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#0a1128] via-transparent to-[#0a1128]" />
+        <div className="pointer-events-none absolute inset-0 bg-[#0a1128]/25" />
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-[#0a1128] to-transparent" />
+      </motion.div>
+
+      <div className="pointer-events-none absolute inset-x-0 top-[2px] mx-auto h-px max-w-3xl bg-gradient-to-r from-transparent via-[#d4af37]/40 to-transparent" />
 
       <motion.div
         initial="hidden"
         whileInView="show"
         viewport={{ once: true }}
         variants={{ hidden: {}, show: { transition: { staggerChildren: 0.16 } } }}
-        className="mx-auto flex max-w-xl flex-col items-center"
+        className="relative z-10 mx-auto -mt-20 flex max-w-xl flex-col items-center md:-mt-24"
       >
         <motion.div
           variants={{ hidden: { opacity: 0, y: 16 }, show: { opacity: 1, y: 0, transition: { duration: 1, ease } } }}
