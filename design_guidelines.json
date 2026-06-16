@@ -1,0 +1,102 @@
+{
+  "theme": "dark",
+  "archetype": "5 (Luxury)",
+  "aesthetic_essence": "Indian Royal Romance, Devotional Radha-Krishna Inspiration, Minimalist Precision",
+  "colors": {
+    "background": {
+      "primary": "#0A1128",
+      "description": "Krishna Midnight Blue - deep, rich, moody base."
+    },
+    "surface": {
+      "primary": "rgba(255, 255, 255, 0.03)",
+      "secondary": "rgba(212, 175, 55, 0.05)",
+      "description": "Ultra-subtle glassmorphism for cards, mimicking shimmery palace interiors."
+    },
+    "text": {
+      "primary": "#FDFBF7",
+      "secondary": "rgba(253, 251, 247, 0.7)",
+      "description": "Pearl Ivory for maximum contrast against the deep blue, never pure white."
+    },
+    "accents": {
+      "gold": "#D4AF37",
+      "saffron": "#F4A460",
+      "lotus_pink": "#EBA0B4",
+      "description": "Saffron Gold for borders/icons, Lotus Pink for subtle hover states or key highlights."
+    }
+  },
+  "typography": {
+    "fonts": {
+      "heading": "Cormorant Garamond",
+      "body": "Outfit",
+      "accent": "Cinzel"
+    },
+    "rules": {
+      "h1": "text-5xl md:text-6xl lg:text-7xl font-light tracking-tight text-[#D4AF37] text-center",
+      "h2": "text-3xl md:text-4xl font-light tracking-normal text-[#FDFBF7]",
+      "h3": "text-2xl font-normal text-[#FDFBF7]",
+      "body": "text-base md:text-lg font-light leading-relaxed text-[rgba(253,251,247,0.8)]",
+      "eyebrow_labels": "text-xs md:text-sm font-medium uppercase tracking-[0.2em] text-[#D4AF37]",
+      "military_touch": "Use wide tracking on uppercase Outfit or Cinzel for date/time/location labels to evoke disciplined, precise military elegance without literal camo/khaki."
+    }
+  },
+  "layout_and_spacing": {
+    "spacing_scale": "Generous (p-12, py-24, py-32). Allow the deep blue background to act as negative space.",
+    "alignment": "Editorial center-alignment for narrative/hero sections. Symmetrical layouts for event details to mimic palace architecture.",
+    "borders": "1px solid rgba(212, 175, 55, 0.2) for cards and dividers. Thin, crisp lines.",
+    "radius": "rounded-sm or rounded-none to maintain sharp, disciplined elegance."
+  },
+  "motion_and_interactions": {
+    "scrolling": "Lenis smooth scroll is MANDATORY for premium weight and momentum.",
+    "reveal": "Framer Motion staggered upward fades (y: 20, opacity: 0) with long duration (0.8s - 1.2s) and custom easing [0.16, 1, 0.3, 1].",
+    "hover": "Subtle glow drop-shadow-[0_0_15px_rgba(235,160,180,0.3)] (Lotus Pink) on interactable gold elements."
+  },
+  "components": {
+    "hero": {
+      "layout": "Full height (min-h-screen) center-aligned.",
+      "visuals": "Deep blue background with TSParticles generating a slow, subtle 'gold dust' effect. Central typography: 'Trayambak & Ojaswini'.",
+      "military_element": "A very tiny, minimalist crossed-swords or twin-sabers SVG in gold (#D4AF37) placed above the wedding date."
+    },
+    "countdown": {
+      "style": "4-column grid. Numbers in massive 'Cormorant Garamond' text-5xl, labels in 'Outfit' uppercase tracking-widest. Separated by 1px gold vertical lines."
+    },
+    "event_timeline": {
+      "style": "3 elegant cards (Haldi, Sangeet, Shaadi). Crystal glassmorphism effect (backdrop-blur-xl bg-white/5 border border-[#D4AF37]/20).",
+      "venue_callout": "Bhanwar Singh Palace, Jaipur prominently displayed in Cinzel."
+    },
+    "photo_gallery": {
+      "style": "Asymmetrical Awwwards-style Bento Grid. Mix of portrait and landscape placeholders. Hovering dims non-hovered images."
+    }
+  },
+  "media": {
+    "couple_placeholder_1": {
+      "url": "https://images.unsplash.com/photo-1621801306185-8c0ccf9c8eb8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTV8MHwxfHNlYXJjaHwzfHxJbmRpYW4lMjB3ZWRkaW5nJTIwY291cGxlfGVufDB8fHx8MTc4MTY1MDcxNXww&ixlib=rb-4.1.0&q=85",
+      "description": "Hands with bangles/henna, evoking the Radha-Krishna holding hands essence.",
+      "category": "gallery"
+    },
+    "couple_placeholder_2": {
+      "url": "https://images.unsplash.com/photo-1722952934708-749c22eb2e58?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTV8MHwxfHNlYXJjaHwyfHxJbmRpYW4lMjB3ZWRkaW5nJTIwY291cGxlfGVufDB8fHx8MTc4MTY1MDcxNXww&ixlib=rb-4.1.0&q=85",
+      "description": "Indian couple in traditional attire.",
+      "category": "gallery"
+    },
+    "palace_architecture_1": {
+      "url": "https://images.unsplash.com/photo-1721572321878-46fbef2e4bbd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MjJ8MHwxfHNlYXJjaHwyfHxyYWphc3RoYW4lMjBwYWxhY2UlMjBhcmNoaXRlY3R1cmV8ZW58MHx8fHwxNzgxNjUwNzI3fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Rajasthani palace door details (pink/gold hues).",
+      "category": "venue"
+    },
+    "texture_background": {
+      "url": "https://images.unsplash.com/photo-1711107752855-1a0eaefc5136?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzJ8MHwxfHNlYXJjaHwxfHxyb3lhbCUyMGJsdWUlMjBnb2xkJTIwdGV4dHVyZXxlbnwwfHx8fDE3ODE2NTA3Mjd8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Deep blue subtle texture, useful for section backgrounds if CSS is not enough.",
+      "category": "background"
+    }
+  },
+  "testing": {
+    "rules": "All interactive and key informational elements MUST include a data-testid attribute in kebab-case."
+  },
+  "instructions_to_main_agent": [
+    "Ensure global background is set to the primary Krishna blue #0A1128.",
+    "Use Lucide icons for basic UI, but use custom SVG for the minimal military crossed swords motif.",
+    "Implement TSParticles for the subtle gold dust effect in the hero section.",
+    "Make sure typography sizes jump dramatically (e.g., massive H1, tiny tracked-out labels) for an editorial luxury feel.",
+    "Use the exact Unsplash URLs provided in 'media' for the gallery and venue placeholders. DO NOT use placeholder text or dummyimage.com."
+  ]
+}
