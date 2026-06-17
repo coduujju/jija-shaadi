@@ -80,8 +80,8 @@ export const GALLERY = [
   },
   {
     url:
-      "https://customer-assets.emergentagent.com/job_captain-love-story/artifacts/o35q2umi_image.png",
-    alt: "A quiet afternoon by the sea",
+      "https://customer-assets.emergentagent.com/job_captain-love-story/artifacts/orfvjtiz_image.png",
+    alt: "Together beneath the palace arches",
     span: "lg:col-span-2",
   },
   {
