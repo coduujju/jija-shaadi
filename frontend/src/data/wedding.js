@@ -62,8 +62,8 @@ export const ESSENCE_IMAGE =
 export const GALLERY = [
   {
     url:
-      "https://customer-assets.emergentagent.com/job_captain-love-story/artifacts/d7uuifry_image.png",
-    alt: "Trayambak & Ojaswini holding hands, in pink and ivory",
+      "https://customer-assets.emergentagent.com/job_captain-love-story/artifacts/irk7vurq_image.png",
+    alt: "Trayambak & Ojaswini holding hands beneath the plumeria",
     span: "lg:col-span-2 lg:row-span-2",
   },
   {
@@ -80,8 +80,8 @@ export const GALLERY = [
   },
   {
     url:
-      "https://customer-assets.emergentagent.com/job_captain-love-story/artifacts/orfvjtiz_image.png",
-    alt: "Together beneath the palace arches",
+      "https://customer-assets.emergentagent.com/job_captain-love-story/artifacts/krdk24yk_image.png",
+    alt: "Quiet smiles on the palace balcony",
     span: "lg:col-span-2",
   },
   {
