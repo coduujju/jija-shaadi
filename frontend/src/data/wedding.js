@@ -58,7 +58,7 @@ export const EVENTS = [
 export const ESSENCE_IMAGE =
   "https://customer-assets.emergentagent.com/job_6145ff5d-d2cd-4374-8dd5-b65b7a24a689/artifacts/gopj6tk6_image.png";
 
-// The couple's own photographs.
+// The couple's own photographs (all IDs visually verified).
 export const GALLERY = [
   {
     url:
@@ -68,25 +68,25 @@ export const GALLERY = [
   },
   {
     url:
-      "https://customer-assets.emergentagent.com/job_captain-love-story/artifacts/kxobq97f_image.png",
-    alt: "A golden-hour moment beneath the trees",
-    span: "",
-  },
-  {
-    url:
-      "https://customer-assets.emergentagent.com/job_captain-love-story/artifacts/tehanxn4_image.png",
+      "https://customer-assets.emergentagent.com/job_captain-love-story/artifacts/63xposcx_image.png",
     alt: "Smiling together in the mountains",
     span: "",
   },
   {
     url:
+      "https://customer-assets.emergentagent.com/job_captain-love-story/artifacts/828er0bn_image.png",
+    alt: "A golden-hour moment under the trees",
+    span: "",
+  },
+  {
+    url:
       "https://customer-assets.emergentagent.com/job_captain-love-story/artifacts/krdk24yk_image.png",
-    alt: "Quiet smiles on the palace balcony",
+    alt: "Quiet smiles in the palace garden",
     span: "lg:col-span-2",
   },
   {
     url:
-      "https://customer-assets.emergentagent.com/job_captain-love-story/artifacts/02rndt6x_image.png",
+      "https://customer-assets.emergentagent.com/job_captain-love-story/artifacts/3bve1hvk_image.png",
     alt: "Chasing the monsoon together",
     span: "",
   },
