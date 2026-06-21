@@ -27,5 +27,11 @@ An aesthetic, minimalist-yet-romantic Indian royal wedding website capturing the
 
 ## Backlog / Next
 - P1: Add the love-story timeline (how they met) if desired.
-- P2: Add RSVP form + backend if guests should respond.
 - P2: Add background music toggle / lightbox for gallery.
+
+## Update (June 2026) — RSVP + time fixes
+- Haldi time changed to 9:00 AM, Sangeet to 7:30 PM.
+- RSVP section added before the footer: collects Name + Attending (Joyfully Accept / Regretfully Decline), saved to MongoDB (db.rsvps).
+- Backend: POST /api/rsvp (validates name), GET /api/rsvp/admin?passcode= (env RSVP_ADMIN_PASSCODE='jerizumil').
+- Private admin Guest List page at /guests (passcode-locked): totals (total/attending/declined), responses table, CSV export.
+- Routing added (BrowserRouter): '/' = wedding page, '/guests' = admin. Verified 100% by testing agent (iteration_2).
