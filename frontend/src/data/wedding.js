@@ -31,8 +31,8 @@ export const EVENTS = [
     subtitle: "The Golden Glow",
     date: "10 July 2026",
     day: "Friday",
-    time: "9:00 PM onwards",
-    note: "An evening drenched in turmeric, marigold & laughter.",
+    time: "9:00 AM onwards",
+    note: "A morning drenched in turmeric, marigold & laughter.",
   },
   {
     id: "sangeet",
@@ -40,7 +40,7 @@ export const EVENTS = [
     subtitle: "A Night of Song",
     date: "10 July 2026",
     day: "Friday",
-    time: "Following the Haldi",
+    time: "7:30 PM onwards",
     note: "Music, dance and stories under the Jaipur sky.",
   },
   {

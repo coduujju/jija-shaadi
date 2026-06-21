@@ -1,4 +1,4 @@
-from fastapi import FastAPI, APIRouter
+from fastapi import FastAPI, APIRouter, HTTPException
 from dotenv import load_dotenv
 from starlette.middleware.cors import CORSMiddleware
 from motor.motor_asyncio import AsyncIOMotorClient
@@ -65,6 +65,50 @@ async def get_status_checks():
             check['timestamp'] = datetime.fromisoformat(check['timestamp'])
     
     return status_checks
+
+# ---------------- RSVP ----------------
+RSVP_PASSCODE = os.environ.get('RSVP_ADMIN_PASSCODE', '')
+
+
+class RSVP(BaseModel):
+    model_config = ConfigDict(extra="ignore")  # Ignore MongoDB's _id field
+
+    id: str = Field(default_factory=lambda: str(uuid.uuid4()))
+    name: str
+    attending: bool
+    created_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
+
+
+class RSVPCreate(BaseModel):
+    name: str
+    attending: bool
+
+
+@api_router.post("/rsvp", response_model=RSVP)
+async def create_rsvp(input: RSVPCreate):
+    name = input.name.strip()
+    if not name:
+        raise HTTPException(status_code=400, detail="Please enter your name.")
+    rsvp = RSVP(name=name, attending=input.attending)
+    doc = rsvp.model_dump()
+    doc['created_at'] = doc['created_at'].isoformat()
+    await db.rsvps.insert_one(doc)
+    return rsvp
+
+
+@api_router.get("/rsvp/admin")
+async def list_rsvps(passcode: str):
+    if not RSVP_PASSCODE or passcode != RSVP_PASSCODE:
+        raise HTTPException(status_code=401, detail="Incorrect passcode.")
+    docs = await db.rsvps.find({}, {"_id": 0}).sort("created_at", -1).to_list(5000)
+    attending = sum(1 for d in docs if d.get('attending'))
+    return {
+        "total": len(docs),
+        "attending": attending,
+        "not_attending": len(docs) - attending,
+        "guests": docs,
+    }
+
 
 # Include the router in the main app
 app.include_router(api_router)
