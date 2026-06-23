@@ -1,7 +1,8 @@
 import React from "react";
 import { motion } from "framer-motion";
+import { Instagram } from "lucide-react";
 import { CrossedSwords, LotusMark } from "./Motifs";
-import { COUPLE, RITUAL_IMAGE } from "../../data/wedding";
+import { COUPLE, RITUAL_IMAGE, INSTAGRAM_URL } from "../../data/wedding";
 
 const ease = [0.16, 1, 0.3, 1];
 
@@ -71,6 +72,18 @@ export const Footer = () => {
         >
           With love &amp; blessings, we await you in Jaipur.
         </motion.p>
+
+        <motion.a
+          href={INSTAGRAM_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          data-testid="instagram-link"
+          variants={{ hidden: { opacity: 0, y: 16 }, show: { opacity: 1, y: 0, transition: { duration: 1, ease } } }}
+          className="group mt-8 inline-flex items-center gap-2.5 rounded-full border border-[#d4af37]/30 px-5 py-2.5 font-body text-[10px] uppercase tracking-[0.25em] text-[#fdfbf7]/70 transition-all duration-300 hover:border-[#d4af37]/70 hover:text-[#fdfbf7] hover:shadow-[0_0_18px_rgba(235,160,180,0.25)]"
+        >
+          <Instagram size={15} className="text-[#d4af37]" />
+          @jabmilatoo
+        </motion.a>
 
         <motion.p
           variants={{ hidden: { opacity: 0, y: 16 }, show: { opacity: 1, y: 0, transition: { duration: 1, ease } } }}

@@ -100,6 +100,9 @@ export const COUPLE_IMAGE =
 export const RITUAL_IMAGE =
   "https://customer-assets.emergentagent.com/job_captain-love-story/artifacts/y55v5w3q_image.png";
 
+// Couple's Instagram.
+export const INSTAGRAM_URL = "https://www.instagram.com/jabmilatoo";
+
 export const VENUE_IMAGE =
   "https://images.unsplash.com/photo-1721572321878-46fbef2e4bbd?crop=entropy&cs=srgb&fm=jpg&q=85&w=1400";
 
